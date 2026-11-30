@@ -1,0 +1,9 @@
+target/
+dist/
+build/
+# 実機の通信記録はカードの中身を含むので公開しない
+trace/*.raw.jsonl
+*.der
+*.log
+.DS_Store
+__pycache__/

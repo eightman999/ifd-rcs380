@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>English</string>
+	<key>CFBundleExecutable</key>
+	<string>libifd_rcs380.dylib</string>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.eightman999.ifd-rcs380</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>IFDRCS380</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>0.1.0</string>
+	<key>ifdCapabilities</key>
+	<string>0x00000000</string>
+	<key>ifdDriverOptions</key>
+	<string>0x0000</string>
+	<key>ifdFriendlyName</key>
+	<array>
+		<string>SONY RC-S380/S</string>
+	</array>
+	<key>ifdLogLevel</key>
+	<string>0x0001</string>
+	<key>ifdManufacturerString</key>
+	<string>ifd-rcs380 project (unofficial)</string>
+	<key>ifdProductID</key>
+	<array>
+		<string>0x06C1</string>
+	</array>
+	<key>ifdProductString</key>
+	<string>Sony RC-S380/S IFD handler (unofficial)</string>
+	<key>ifdProtocolSupport</key>
+	<string>0x00000001</string>
+	<key>ifdVendorID</key>
+	<array>
+		<string>0x054C</string>
+	</array>
+	<key>ifdVersionNumber</key>
+	<string>0x00000001</string>
+</dict>
+</plist>

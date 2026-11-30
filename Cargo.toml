@@ -1,0 +1,23 @@
+[package]
+name = "ifd-rcs380"
+version = "0.1.0"
+edition = "2021"
+description = "Unofficial macOS PC/SC (IFD handler) driver for the Sony RC-S380/S NFC reader"
+license = "Apache-2.0"
+repository = "https://github.com/eightman999/ifd-rcs380"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "ifd_rcs380"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+nusb = "0.2.9"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
